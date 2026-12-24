@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@walletconnect/web3-provider": "^1.8.0",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.7",
     "ethers": "^6.13.5",
     "vue": "^3.5.13",
